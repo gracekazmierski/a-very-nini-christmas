@@ -1,0 +1,36 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0e1230;
+  /* a quiet knitted-jumper pattern around the screen, hard pixels only */
+  background-image: url("../assets/knit.svg");
+  background-size: 64px 64px;
+  image-rendering: pixelated;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  display: block;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  outline: none;
+  background: #0e1230;
+  box-shadow: 0 0 0 4px #1a1428, 0 0 0 8px #fff, 0 0 0 12px #9c2038;
+}
+#speech {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+noscript { color: #fff; font-family: monospace; }
